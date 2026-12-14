@@ -1,26 +1,28 @@
 # AI UX & Capability Teardown Lab
 
-[![30 秒工作台走查](public/media/portfolio-walkthrough.gif)](public/media/portfolio-walkthrough.mp4)
+[![30-second walkthrough](public/media/portfolio-walkthrough.gif)](public/media/portfolio-walkthrough.mp4)
 
-[打开在线工作台](https://ai-ux-teardown-lab.vercel.app/) · [下载 30 秒录屏](public/media/portfolio-walkthrough.mp4)
+[Open the live workbench](https://ai-ux-teardown-lab.vercel.app/) · [Download the 30-second recording](public/media/portfolio-walkthrough.mp4)
 
-## 项目定位
+**One ruler, three AI products.**
 
-面向 AI 产品经理、用户研究与评测团队的竞品体验拆解工作台。用统一的能力与体验维度横向比较 Notion AI、Perplexity Pro 和 ElevenLabs，再把检查中的具体摩擦点转成可讨论、可验证的改版方案。
+Notion AI, Perplexity Pro, ElevenLabs: three products, three playbooks. This workbench tears them down on one five-dimension scale: how many steps to start, whether results trace back to sources, how long you wait, whether cost is clear before you commit, and how far the AI actually goes. Fifteen checks scored item by item, friction points turned into verifiable redesign proposals.
 
-## 功能架构
+## What it does
 
-| 模块 | 可操作能力 |
+| Module | Capability |
 |---|---|
-| Executive Product Scorecards | 浏览三个产品的关键指标、相对优势和体验短板。 |
-| Side-by-Side Benchmark Matrix | 对照使用门槛、证据溯源、时延、定价可预测性和 AI 能力等五个维度。 |
-| Capability Footprint | 切换雷达图和分组柱状图，查看同一量表下的能力轮廓与差距。 |
-| 15-Point AI Capability & UX Checklist | 按类别和结果筛选检查项，展开详细评估，查看通过、部分通过与失败的分布。 |
-| Before → After Redesign | 按产品浏览 6 项改版建议，对照当前流程、拟议改动、设计理由与预期验证指标。 |
-| Executive Summary | 预览 Markdown 摘要并复制，便于提交评审或纳入研究记录。 |
+| Executive Product Scorecards | Key metrics, relative strengths, and experience gaps for all three products on one screen. |
+| Side-by-Side Benchmark Matrix | Onboarding threshold, evidence traceability, latency, pricing predictability, and AI capability, five dimensions in one table. |
+| Capability Footprint | Radar and grouped-bar views switch freely; capability profiles and gaps on the same scale, visible at a glance. |
+| 15-Point AI Capability & UX Checklist | Fifteen checks filterable by category and result, each expandable into its full assessment, pass / partial / fail distribution up front. |
+| Before → After Redesign | Six redesign proposals, each with current flow, proposed change, design rationale, and validation metric. |
+| Executive Summary | Markdown summary previewed and copied in one click, straight into the review meeting. |
 
-## 建议体验路径
+## One complete teardown path
 
-先用三方矩阵定位差距，再在检查清单筛选「Transparency & Grounding」，回看对应的评估记录。最后按产品切换改版建议，将发现转成下一轮可验证的改动。
+Locate the gaps in the three-way matrix, filter the checklist to "Transparency & Grounding" for the assessment records, then switch to the redesign proposals for fixes and validation metrics. The shared finding is already clear: none of the three products states the credit cost before you start. Credits are a black box. The fix is on the table too: show expected consumption and remaining balance before the run begins.
 
-评测分数用于同一量表下的对照，改版影响指标用于设计后续验证。
+## Next
+
+More AI products and version tracking, turning a one-off teardown into a living competitor radar: new release drops, the scale re-runs, gap changes surface automatically.
